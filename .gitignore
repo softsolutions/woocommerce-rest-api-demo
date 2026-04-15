@@ -1,0 +1,14 @@
+# Environment files with secrets
+.env
+api-client/.env
+
+# Node modules
+node_modules/
+api-client/node_modules/
+
+# Docker volumes (if mounted locally)
+mysql_data/
+
+# OS files
+.DS_Store
+Thumbs.db

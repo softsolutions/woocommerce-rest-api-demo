@@ -1,0 +1,16 @@
+{
+  "name": "woocommerce-api-client",
+  "version": "1.0.0",
+  "description": "Node.js scripts to test WooCommerce REST API",
+  "scripts": {
+    "list-products": "node 01-list-products.js",
+    "create-product": "node 02-create-product.js",
+    "list-orders": "node 03-list-orders.js",
+    "create-order": "node 04-create-order.js",
+    "customers": "node 05-customers.js"
+  },
+  "dependencies": {
+    "@woocommerce/woocommerce-rest-api": "^1.0.1",
+    "dotenv": "^16.4.5"
+  }
+}
